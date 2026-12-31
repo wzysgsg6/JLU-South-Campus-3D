@@ -10,7 +10,7 @@ JLU South Campus 3D — an unofficial, community-maintained Blender reconstructi
 
 ## 体验和编辑
 
-- 发布包中的 `F91-campus.blend`：使用 Blender 5.3.1 或兼容版本打开。建议先另存副本，不执行不明脚本。普通电脑可先查看视口，最终渲染请根据设备资源调节。原工程使用 CPU 四线程 Cycles。
+- [F91 预发行下载页](https://github.com/wzysgsg6/JLU-South-Campus-3D/releases/tag/v0.1-f91)：可编辑模型已全部发布。下载 `F91-campus-small.7z.001` 至 `.030` 全部30卷及 `F91-campus-small-SHA256SUMS.txt`、`F91-campus-small-RESTORE.md`，放到同一目录；用 7-Zip 打开第一卷即可解压 `F91-campus-public.blend`（工程、分卷 SHA-256 已核验）。使用 Blender 5.3.1 或兼容版本打开，建议先另存副本，不执行不明脚本。普通电脑可先查看视口，最终渲染请根据设备资源调节。原工程使用 CPU 四线程 Cycles。
 - `F91-offline-walk.zip`：完整解压后打开 `F91_K区近景/00_近景漫游.html`。WASD 移动、拖动转向、F 切换飞行，右上角切换近景。保留解压后的文件夹结构。
 - `src/` 是本轮近景开发的部分原始脚本，依赖历史工作目录和生成缓冲，不保证独立一键重建；可编辑 Blender 文件是本版的主要协作基线。
 
