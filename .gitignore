@@ -1,0 +1,10 @@
+*.blend
+*.blend1
+*.zip
+*.7z*
+__pycache__/
+.env
+*.log
+private/
+work/
+release/
